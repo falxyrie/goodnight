@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Sayang ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background:linear-gradient(135deg,#ffb6c1,#ffd6e8);
+}
+
+.card{
+    width:90%;
+    max-width:450px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff4d6d;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:25px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    margin:8px;
+    transition:.3s;
+}
+
+.yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+.no{
+    background:#888;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<div class="card" id="page1">
+
+<h1>🌙❤️</h1>
+
+<p>
+Sayang...<br><br>
+
+Udah malam loh 🥺<br>
+Besok masih banyak aktivitas yang harus dijalani.<br><br>
+
+Aku pengen kamu istirahat yang cukup supaya tetap sehat, tetap cantik, dan besok bangun dengan semangat. 🤍
+</p>
+
+<button class="yes" onclick="tidur()">
+😴 Iya, Aku Tidur
+</button>
+
+<button class="no" onclick="belum()">
+🙄 Masih Mau Begadang
+</button>
+
+</div>
+
+<div class="card" id="page2" style="display:none;">
+
+<h1>🥹💖</h1>
+
+<p>
+Yeayy... makasih ya sayang ❤️<br><br>
+
+Sekarang tutup HP pelan-pelan...<br>
+Tarik selimutmu...<br>
+Pejamkan mata...<br><br>
+
+Semoga mimpi indah ya. 🌙✨<br>
+Aku selalu mendoakan yang terbaik buat kamu.<br><br>
+
+Good Night 🤍
+</p>
+
+</div>
+
+<div class="card" id="page3" style="display:none;">
+
+<h1>🥺</h1>
+
+<p>
+Yakin masih mau begadang?<br><br>
+
+Kalau kamu kurang tidur nanti gampang capek, pusing, dan besok ngantuk terus loh... 😔<br><br>
+
+Aku lebih senang lihat kamu sehat daripada terus-terusan begadang. ❤️
+</p>
+
+<button class="yes" onclick="kembali()">
+😴 Oke Deh, Aku Tidur
+</button>
+
+</div>
+
+<script>
+
+function tidur(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+
+function belum(){
+    document.getElementById("page1").style.display="none";
+    document.getElementById("page3").style.display="block";
+}
+
+function kembali(){
+    document.getElementById("page3").style.display="none";
+    document.getElementById("page2").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
